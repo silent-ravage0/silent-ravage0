@@ -44,22 +44,22 @@
 
 ---
 
-<h2 align="center">🧾 About Me</h2>
+<h2 align="center">🥷 About Me</h2>
 
 <p align="center">
-  Shadow Who lose In a Maze.........
+  A shadow navigating the complex maze of cyberspace..
 </p>
 
 <p align="center">
-  I’m looking forward to collaborate on cybersecurity related projects.
+ I am a tech enthusiast focused on mastering Cybersecurity and exploring the latest advancements in Artificial Intelligence, Machine Learning, and Large Language Models (LLMs).
 </p>
 
 <p align="center">
-  Learning about Cyber Security and AI/ML/LLM stuff.
+ 🤝Open to collaborating on open-source cybersecurity projects and innovative tech builds.
 </p>
 
 <p align="center">
-  Ask me about anything, I am happy to help, only if the ball is in my court!😉
+  💬Feel free to reach out with any questions. I’m always happy to help if it’s within my wheelhouse! 😉
 </p>
 
 ---
