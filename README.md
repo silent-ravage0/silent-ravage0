@@ -101,12 +101,19 @@
     <img src="https://img.shields.io/badge/TryHackMe-Visit%20My%20Profile-red?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe Profile" />
   </a>
 </p>
-<h2 align="center">HackTheBox</h2>
+<h2 align="center">HackTheBox🎯</h2>
 <p align="center">
-  <a href="" target="_blank">
+  <a href="https://profile.hackthebox.com/profile/019d624c-b277-7234-b5d4-f1a2cd157423" target="_blank">
     <img src="https://img.shields.io/badge/HackTheBox-Visit%20My%20Profile-green?style=for-the-badge&logo=hackthebox&logoColor=white" alt="HackTheBox Profile" />
   </a>
 </p>
+<h2 align="center">HackerOne🕸️</h2>
+<p align="center">
+  <a href="https://hackerone.com/silent_ravage" target="_blank">
+    <img src="https://img.shields.io/badge/HackerOne-Visit%20My%20Profile-black?style=for-the-badge&logo=hackerone&logoColor=white" alt="HackerOne Profile" />
+  </a>
+</p>
+
 
 ---
 
