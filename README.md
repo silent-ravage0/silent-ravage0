@@ -101,6 +101,12 @@
     <img src="https://img.shields.io/badge/TryHackMe-Visit%20My%20Profile-red?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe Profile" />
   </a>
 </p>
+<h2 align="center">HackTheBox</h2>
+<p align="center">
+  <a href="" target="_blank">
+    <img src="https://img.shields.io/badge/HackTheBox-Visit%20My%20Profile-green?style=for-the-badge&logo=hackthebox&logoColor=white" alt="HackTheBox Profile" />
+  </a>
+</p>
 
 ---
 
